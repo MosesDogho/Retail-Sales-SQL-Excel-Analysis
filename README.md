@@ -35,6 +35,9 @@ A fictional retail sales dataset containing 30 transactions was analyzed to iden
 - Interactive salesperson slicer
 - Linked KPI values
 - Business insights summary
+- ## Interactive Excel Dashboard
+
+![Retail Sales Performance Dashboard](Retail_Sales_Dashboard.png)
 
 ## Project Files
 - Retail_Sales_Analysis.sql — SQL analysis queries
